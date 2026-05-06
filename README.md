@@ -5,3 +5,4 @@ Retwork is a novel protocol which works under the limitations imposed by commerc
 
 Original project: https://github.com/cschenxy/Retwork-Experiment
 
+Paper: https://www.usenix.org/conference/atc20/presentation/liu-jia
