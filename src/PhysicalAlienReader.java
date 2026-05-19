@@ -121,7 +121,11 @@ public class PhysicalAlienReader {
         reader.setAcquireG2Target(target);
 
         // Retwork only checks whether at least one tag exists.
+        reader.setTimeOutMilliseconds(1000);
         reader.setAcquireG2Count(config.queryAcquireCount);
+        reader.setAcquireG2Cycles(1);
+        reader.setAcquireG2Q(3);
+        reader.doReaderCommand("AcqG2QMax = 6");
 
         return reader.getCustomTagList();
     }
